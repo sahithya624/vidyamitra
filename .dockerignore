@@ -1,0 +1,22 @@
+# Node artifacts
+web/node_modules
+web/dist
+
+# Python venvs
+.venv*
+
+# Python cache
+__pycache__
+*.pyc
+
+# Git
+.git
+.gitignore
+
+# IDE
+.vscode
+.idea
+
+# OS
+.DS_Store
+Thumbs.db
